@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamur Tiram Cianjur | Fresh & Berkualitas Premium</title>
+  <style>
+    :root {
+      --primary: #228B22;
+      --dark: #006400;
+      --light: #f8f9fa;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: var(--light);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), var(--dark));
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '🍄';
+      font-size: 140px;
+      position: absolute;
+      opacity: 0.12;
+      top: -30px;
+      right: 30px;
+      animation: float 7s infinite ease-in-out;
+    }
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-25px); }
+    }
+    h1 { font-size: 3.2rem; margin-bottom: 10px; }
+    .tagline { font-size: 1.35rem; margin-bottom: 30px; }
+
+    .btn {
+      display: inline-block;
+      background: white;
+      color: var(--primary);
+      padding: 14px 32px;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: bold;
+      margin: 10px;
+      transition: all 0.3s ease;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .btn:hover {
+      transform: translateY(-5px) scale(1.08);
+      background: #f0f0f0;
+    }
+    .whatsapp-btn {
+      background: #25D366;
+      color: white;
+    }
+
+    .container { max-width: 1180px; margin: auto; padding: 20px; }
+
+    section {
+      margin: 50px 0;
+      padding: 40px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      animation: fadeInUp 0.8s ease forwards;
+      opacity: 0;
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: var(--primary);
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 12px;
+      margin-bottom: 25px;
+    }
+
+    .img-container {
+      text-align: center;
+      margin: 25px 0;
+    }
+    img {
+      max-width: 100%;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      transition: transform 0.4s ease;
+    }
+    img:hover { transform: scale(1.04); }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 20px;
+      margin: 30px 0;
+    }
+    .gallery img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+    }
+    th, td {
+      padding: 16px;
+      text-align: left;
+      border-bottom: 1px solid #eee;
+    }
+    th {
+      background: var(--primary);
+      color: white;
+    }
+
+    .footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.4rem; }
+      header { padding: 80px 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍄 Jamur Tiram Cianjur</h1>
+  <p class="tagline">Segar • Higienis • Diproduksi Sendiri • Tanpa Bahan Kimia</p>
+  <a href="#produk" class="btn">Lihat Produk</a>
+  <a href="#kontak" class="btn whatsapp-btn">💬 Hubungi via WhatsApp</a>
+</header>
+
+<div class="container">
+
+  <!-- Pengertian Jamur Tiram -->
+  <section id="pengertian">
+    <h2>Pengertian Jamur Tiram</h2>
+    <div class="img-container">
+      <img src="https://i.pinimg.com/736x/50/67/a1/5067a14b191c9e78bf7b10f853bd59ec.jpg" alt="Baglog Media Tanam Jamur Tiram">
+    </div>
+    <p><strong>Jamur Tiram (Pleurotus ostreatus)</strong> adalah salah satu jenis jamur konsumsi yang paling populer di Indonesia. Bentuknya menyerupai kerang atau tiram laut, berwarna putih hingga krem, dengan tekstur kenyal dan rasa yang gurih enak.</p>
+    <p>Jamur ini kaya protein nabati, serat, vitamin B kompleks, dan antioksidan. Sangat cocok sebagai makanan sehat, rendah kalori, dan menjadi pilihan favorit untuk menu vegetarian.</p>
+  </section>
+
+  <!-- Tentang Kami -->
+  <section id="tentang">
+    <h2>Tentang Usaha Kami</h2>
+    <p>Kami adalah kelompok siswa SMA Al-Azhary Cianjur yang mengembangkan usaha budidaya jamur tiram skala rumah. Modal awal hanya Rp 5 juta, memanfaatkan lahan sendiri, dan menghasilkan jamur tiram berkualitas tinggi secara higienis tanpa bahan kimia.</p>
+    <div class="img-container">
+      <img src="https://i.pinimg.com/736x/45/c2/ea/45c2ea9cdb5d460d786912381f7602d6.jpg" alt="Bibit Baglog Jamur Tiram Putih">
+    </div>
+  </section>
+
+  <!-- Produk Kami -->
+  <section id="produk">
+    <h2>Produk Kami</h2>
+    <table>
+      <tr>
+        <th>Produk</th>
+        <th>Harga</th>
+        <th>Keterangan</th>
+      </tr>
+      <tr>
+        <td><strong>Jamur Tiram Segar</strong></td>
+        <td>Rp 15.000 / kg</td>
+        <td>Panen setiap hari, super segar</td>
+      </tr>
+      <tr>
+        <td><strong>Jamur Tiram Kering</strong></td>
+        <td>Rp 80.000 / kg</td>
+        <td>Tahan lama, cocok untuk oleh-oleh</td>
+      </tr>
+      <tr>
+        <td><strong>Jamur Goreng Tepung Siap Saji</strong></td>
+        <td>Rp 35.000 / paket (250 gr)</td>
+        <td>Siap digoreng, renyah gurih</td>
+      </tr>
+      <tr>
+        <td><strong>Bibit & Media Tanam (Baglog)</strong></td>
+        <td>Rp 20.000 / bungkus (10 kantong)</td>
+        <td>Siap tanam untuk pemula</td>
+      </tr>
+    </table>
+
+    <div class="gallery">
+      <img src="https://i.pinimg.com/736x/15/ca/58/15ca58df0d3171a5fe13985a28a41595.jpg" alt="Budidaya Jamur Tiram">
+      <img src="https://i.pinimg.com/736x/45/c2/ea/45c2ea9cdb5d460d786912381f7602d6.jpg" alt="Jamur Tiram Putih">
+      <img src="https://i.pinimg.com/736x/50/67/a1/5067a14b191c9e78bf7b10f853bd59ec.jpg" alt="Media Tanam Baglog">
+    </div>
+  </section>
+
+  <!-- Proses Produksi -->
+  <section id="proses">
+    <h2>Proses Produksi</h2>
+    <p>Kami menerapkan metode budidaya yang higienis dan alami, mulai dari persiapan media, sterilisasi, inokulasi, inkubasi, pemeliharaan, hingga panen dan pengemasan. Semua proses dilakukan dengan teliti agar menghasilkan jamur tiram berkualitas premium.</p>
+  </section>
+
+  <!-- Proyeksi Keuntungan -->
+  <section id="keuntungan">
+    <h2>Proyeksi Keuntungan</h2>
+    <p>Dengan produksi rata-rata 150 kg per bulan, kami memperkirakan <strong>untung bersih Rp 1,6 juta per bulan</strong>. Break even point hanya 3,5 bulan. Usaha ini sangat potensial untuk terus dikembangkan.</p>
+  </section>
+
+  <!-- Kontak -->
+  <section id="kontak">
+    <h2>Hubungi Kami</h2>
+    <p><strong>Instagram:</strong> <a href="https://instagram.com/jamurtiramcianjur" target="_blank">@jamurtiramcianjur</a></p>
+    <p><strong>WhatsApp:</strong> <a href="https://wa.me/628xxxxxxxxxx" target="_blank" style="color:#25D366; font-weight:bold;">08xx-xxxx-xxxx</a> (0819-7309-3901)</p>
+    <p><strong>Lokasi:</strong> Cianjur, Jawa Barat</p>
+    
+    <a href="https://wa.me/628xxxxxxxxxx" class="btn whatsapp-btn" style="display:block; text-align:center; margin:25px auto; max-width:320px;">
+      💬 Chat WhatsApp Sekarang
+    </a>
+  </section>
+
+</div>
+
+<footer class="footer">
+  <p>&copy; 2026 Mini Business Plan Budidaya Jamur Tiram - Kelompok 3 SMA Al-Azhary Cianjur</p>
+  <p>Mari dukung produk lokal Indonesia! 🌱🍄</p>
+</footer>
+
+</body>
+</html>
